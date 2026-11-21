@@ -1,6 +1,6 @@
 # Fernando Vidal Porto | Game & Software Development
 
-I am an independent developer based in Uberlândia, Brazil, and study Systems Analysis and Development (ADS) at UNINTER. My projects cover gameplay programming, 3D asset integration, editor tooling, playtesting and software automation.
+I am an independent developer based in Brazil, and study Systems Analysis and Development (ADS) at UNINTER. My projects cover gameplay programming, 3D asset integration, editor tooling, playtesting and software automation.
 
 ## Game development
 
@@ -28,17 +28,23 @@ Independent game projects created on Roblox. Individual game links and source fi
 
 ## Engine and software projects
 
-### Lior Engine 0.5, Estação Eco and Setor 07
+### Lior Engine 0.5 | 3D game editor and runtime
 
-I created Lior Engine, a Windows 3D editor and player using C++, OpenGL 3.3 and Lua 5.4. The editor supports scene hierarchy, entity inspection and in-editor playtesting. Estação Eco is an arena prototype built with Lior Engine. Setor 07 is a sample scene.
+I created Lior Engine, a Windows 3D editor and player using C++, OpenGL 3.3 and Lua 5.4. The editor supports scene hierarchy, entity inspection and in-editor playtesting. The sample source below illustrates scene handling and rendering.
 
 - [Scene document source sample](lior-scene_document.cpp)
 - [Renderer source sample](lior-renderer.cpp)
-- [Estação Eco Lua gameplay sample](eco.lua)
+### Lior games | Estação Eco and Setor 07
+
+**Estação Eco** is a Windows arena FPS prototype built with Lior Engine 0.5. The player navigates an arena and disables six robots before the shield runs out. Robot patrols and attacks are scripted in Lua. The project demonstrates how a scene authored in the editor runs as a standalone game.
+
+**Setor 07** is a separate playable sample scene built with Lior Engine.
+
+[View the Estação Eco Lua gameplay sample](eco.lua)
 
 ### Porto Automation
 
-Independent software automation project. Source and a public demonstration are pending.
+I created Porto Automation as an independent software project focused on automation. It is part of my software development portfolio alongside game development and engine tooling. I can discuss the project and its workflow in a walkthrough.
 
 ## Additional work
 
