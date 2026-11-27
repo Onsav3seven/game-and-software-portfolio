@@ -24,7 +24,12 @@ A first-person Godot horror prototype focused on exploration, puzzle interaction
 
 ### Roblox projects
 
-Independent game projects created on Roblox. Individual game links and source files are pending.
+I built these Roblox Studio prototypes to test gameplay ideas and demonstrate my Lua scripting skills.
+
+- [Robloxscape](https://www.roblox.com/pt/games/132667803842440/Robloxscape)
+- [Pula ou Cai](https://www.roblox.com/pt/games/122080100430101/Pula-ou-Cai)
+
+The links open the experience pages on Roblox. Play access may depend on your Roblox account.
 
 ## Engine and software projects
 
@@ -53,7 +58,7 @@ I created Porto Automation as an independent software project focused on automat
 
 ## About this repository
 
-The source files are portfolio samples from larger local projects. They reference scenes, headers or assets in their respective development projects and are provided for review. The repository does not include playable builds. Third-party assets retain the terms of their respective licenses.
+The source files are portfolio samples from larger local projects. They reference scenes, headers or assets in their respective development projects and are provided for review. The Roblox prototypes are linked above. The Godot and Lior projects are represented here by screenshots and source samples. Third-party assets retain the terms of their respective licenses.
 
 [LinkedIn](https://www.linkedin.com/in/fernando-vidal-porto-4193271a1/)
 
