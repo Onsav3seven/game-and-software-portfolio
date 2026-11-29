@@ -12,6 +12,12 @@ A Godot 4 fantasy RPG prototype with connected regions, class selection, NPC rou
 
 [Aqualumius in-game effects preview](aqualumius.png)
 
+#### Vales de Aurora NPC Pack | Unity
+
+A fantasy character pack for Unity featuring five FBX models: Borgon, Elara, Kenji, Mara, and Thalia. The `.unitypackage` also includes the `ElencoAurora.cs` Unity Editor script.
+
+[Ask about purchasing the NPC pack](mailto:trabalhodesenvolvimetosoft@gmail.com?subject=Vales%20de%20Aurora%20NPC%20Pack%20-%20Purchase%20Inquiry)
+
 ### Contramão | Windows and Android
 
 A night-time arcade racing prototype with drift, nitro, reactive cameras, a garage and pursuit systems. The Android adaptation has a separate control and testing workflow. See the [desktop gameplay script](contramao-gameplay.gd) and the [Android gameplay script](contramao-android-gameplay.gd).
