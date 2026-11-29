@@ -16,6 +16,8 @@ A Godot 4 fantasy RPG prototype with connected regions, class selection, NPC rou
 
 A fantasy character pack for Unity featuring five FBX models: Borgon, Elara, Kenji, Mara, and Thalia. The `.unitypackage` also includes the `ElencoAurora.cs` Unity Editor script.
 
+**Price: US$3.99 for the full pack.**
+
 [Ask about purchasing the NPC pack](mailto:trabalhodesenvolvimetosoft@gmail.com?subject=Vales%20de%20Aurora%20NPC%20Pack%20-%20Purchase%20Inquiry)
 
 ### Contramão | Windows and Android
