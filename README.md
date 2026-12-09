@@ -26,7 +26,7 @@ A fantasy character pack for Unity featuring five FBX models: Borgon, Elara, Ken
 
 ### Contramão | Windows and Android
 
-A night-time arcade racing prototype with drift, nitro, reactive cameras, a garage and pursuit systems. The Android adaptation has a separate control and testing workflow. See the [desktop gameplay script](contramao-gameplay.gd) and the [Android gameplay script](contramao-android-gameplay.gd).
+A night-time arcade racing prototype with drift, nitro, reactive cameras, a garage and pursuit systems. To review the Android port, start with the [touch and controller mappings](contramao-android-gameplay.gd#L1419-L1466), then compare how the [Android physics loop](contramao-android-gameplay.gd#L733-L743) and the [Windows physics loop](contramao-gameplay.gd#L598-L608) read steering, drift, and nitro input.
 
 ![Contramão gameplay](contramao.png)
 
