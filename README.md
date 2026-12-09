@@ -2,6 +2,10 @@
 
 I am an independent developer based in Brazil, and study Systems Analysis and Development (ADS) at UNINTER. My projects cover gameplay programming, 3D asset integration, editor tooling, playtesting and software automation.
 
+## Porto Idiomas 1.2 | Android app
+
+I built an English-learning app for Brazilian Portuguese speakers using Java, Android WebView, and JavaScript. It includes offline listening exercises, speech-to-text transcript comparison, spaced review, and optional conversational AI integrations. See the [project overview](porto-idiomas/README.md).
+
 ## Game development
 
 ### Vales de Aurora
