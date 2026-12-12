@@ -1,4 +1,6 @@
-# Fernando Vidal Porto | Game & Software Development
+# Fernando Vidal Porto
+
+**Game & Software Developer | Godot 4 · C++ · Python · OpenGL · Automation**
 
 I am an independent developer based in Brazil, and study Systems Analysis and Development (ADS) at UNINTER. My projects cover gameplay programming, 3D asset integration, editor tooling, playtesting and software automation.
 
@@ -6,7 +8,7 @@ I am an independent developer based in Brazil, and study Systems Analysis and De
 
 | Project | Try it / review it |
 | --- | --- |
-| **Lior Engine 0.5** — C++20, OpenGL, Lua | [Windows executable demo](https://github.com/Onsav3seven/lior-engine/blob/main/downloads/Lior-0.5-Windows.zip?raw=true) · [Source, tests and architecture](https://github.com/Onsav3seven/lior-engine) · [Editor preview](https://github.com/Onsav3seven/lior-engine/blob/main/media/lior-editor-preview.mp4?raw=true) |
+| **Lior Engine 0.5** — C++20, OpenGL, Lua | [Windows executable demo](https://github.com/Onsav3seven/lior-engine/blob/main/downloads/Lior-0.5-Windows.zip?raw=true) · [Source, tests and architecture](https://github.com/Onsav3seven/lior-engine) · [37-second editor and play-mode video](https://github.com/Onsav3seven/lior-engine/blob/main/media/lior-editor-preview.mp4?raw=true) |
 | **Contramão** — Godot arcade racing | [20-second gameplay](https://github.com/Onsav3seven/contramao/blob/main/media/contramao-gameplay.mp4?raw=true) · [Complete Godot snapshot](https://github.com/Onsav3seven/contramao/blob/main/downloads/Contramao-Godot-Source.zip?raw=true) · [Build instructions](https://github.com/Onsav3seven/contramao) |
 | **Porto Automation** — Python administrative workflows | [Application and offline automation demo](https://github.com/Onsav3seven/porto-automation) |
 | **Vales de Aurora** — Godot RPG prototype | [Runnable standalone weather study](https://github.com/Onsav3seven/vales-de-aurora) |
@@ -15,7 +17,7 @@ I am an independent developer based in Brazil, and study Systems Analysis and De
 
 The Windows Lior bundle includes the executable and sample scene; extract the entire ZIP before running. Contramão's complete source snapshot runs with Godot 4.7.2. Porto Automation includes an offline demonstration using synthetic data, with no external credentials required. Each repository documents its architecture and setup.
 
-**Verification:** Lior compiled with MinGW-w64 and passed its scene-document regression test. Porto Automation passed 104 local tests. Contramão and the Vales weather study passed headless startup checks; this is not a full graphical playthrough. The short Lior preview is labeled as a presentation of an actual editor screenshot, rather than gameplay. FALSE remains a source excerpt; Roblox place source files are not distributed.
+**Verification:** Lior compiled with MinGW-w64 and passed its scene-document regression test. Porto Automation passed 104 local tests. Contramão and the Vales weather study passed headless startup checks; this is not a full graphical playthrough. The Lior video shows actual entity editing and in-editor play mode. FALSE remains a source excerpt; Roblox place source files are not distributed.
 
 ## Porto Idiomas 1.2 | Android app
 
