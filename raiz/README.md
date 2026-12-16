@@ -1,6 +1,8 @@
 # RAIZ · O Vale da Aurora
 
-**[▶ Ver os três puzzles em movimento · 20 s](Vale-da-Aurora.mp4?raw=true)**
+[Assistir aos seis vídeos no navegador](https://htmlpreview.github.io/?https://github.com/Onsav3seven/game-and-software-portfolio/blob/main/raiz/galeria.html)
+
+**[▶ Ver os três puzzles em movimento · 20 s](https://htmlpreview.github.io/?https://github.com/Onsav3seven/game-and-software-portfolio/blob/main/raiz/galeria.html#Vale-da-Aurora)**
 
 ![Uma faixa verde e violeta atravessa o céu atrás das estrelas do santuário](Aurora.png)
 
@@ -21,15 +23,15 @@ Os santuários podem ser visitados em qualquer ordem. Durante os testes, o progr
 
 | Cena | O que observar |
 |---|---|
-| [▶ A disputa pela mochila · 12 s](Retomada.mp4?raw=true) | Lia firma os pés e puxa. As alças esticam, o macaco perde o equilíbrio e procura o chão com as mãos. Depois do esforço, Lia recupera o fôlego. |
-| [▶ Expressões dos animais · 8 s](Expressoes.mp4?raw=true) | O olhar acompanha Lia. Piscadas, pequenas mudanças nas orelhas e a abertura da mandíbula dão ritmo à reação. |
-| [▶ Gestos do acampamento · 18 s](Oficios.mp4?raw=true) | Cozinhar, plantar, colher e descansar exigem que as mãos e o peso do corpo acompanhem a altura dos objetos. |
+| [▶ A disputa pela mochila · 12 s](https://htmlpreview.github.io/?https://github.com/Onsav3seven/game-and-software-portfolio/blob/main/raiz/galeria.html#Retomada) | Lia firma os pés e puxa. As alças esticam, o macaco perde o equilíbrio e procura o chão com as mãos. Depois do esforço, Lia recupera o fôlego. |
+| [▶ Expressões dos animais · 8 s](https://htmlpreview.github.io/?https://github.com/Onsav3seven/game-and-software-portfolio/blob/main/raiz/galeria.html#Expressoes) | O olhar acompanha Lia. Piscadas, pequenas mudanças nas orelhas e a abertura da mandíbula dão ritmo à reação. |
+| [▶ Gestos do acampamento · 18 s](https://htmlpreview.github.io/?https://github.com/Onsav3seven/game-and-software-portfolio/blob/main/raiz/galeria.html#Oficios) | Cozinhar, plantar, colher e descansar exigem que as mãos e o peso do corpo acompanhem a altura dos objetos. |
 
 ## A luz entre as árvores
 
 ![Comparação da trilha em duas etapas de desenvolvimento](Antes-Depois.png)
 
-**[▶ Caminhar pela mata · 8 s](Arvoredo.mp4?raw=true)** · **[▶ Ver a correnteza e a remada · 9 s](Correnteza.mp4?raw=true)**
+**[▶ Caminhar pela mata · 8 s](https://htmlpreview.github.io/?https://github.com/Onsav3seven/game-and-software-portfolio/blob/main/raiz/galeria.html#Arvoredo)** · **[▶ Ver a correnteza e a remada · 9 s](https://htmlpreview.github.io/?https://github.com/Onsav3seven/game-and-software-portfolio/blob/main/raiz/galeria.html#Correnteza)**
 
 A câmera próxima deixou evidente a repetição das copas. No Blender, dez variações de árvores receberam galhos assimétricos, raízes expostas e conjuntos de folhas. No Godot, o vento movimenta a folhagem e a luz muda ao longo do dia. Na água, o contato do remo produz ondas que atravessam o reflexo da mata.
 
