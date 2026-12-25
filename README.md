@@ -82,6 +82,17 @@ I created Porto Automation as an independent software project focused on automat
 
 ## Additional work
 
+### Stylized 3D animation tooling | Three.js / Blender workflow
+
+An in-progress technical production pipeline for original animation. It uses rigged character models, modular materials and reusable motion controls to achieve a hand-drawn 2D look in a 3D environment.
+
+- **Reusable character components:** modular garment meshes, articulated hands, eye sockets and facial expression controls with deterministic restoration of the original rig state.
+- **Motion and camera tools:** motion-capture retargeting, contact-aware prop interaction, independently timed background actions and event-driven cinematic camera changes.
+- **Validation:** frame-by-frame viewport tests at 24 fps, regression checks on protected poses and rollback tests. A 5-second integrated character preview was tested across 120 frames; additional modules are still being integrated.
+
+This is a development-stage technical demonstration, not a completed animated episode. Private character assets, production files and unreleased footage are not distributed here.
+
+
 - **3D and animation:** a low-poly rock study, a fantasy world map, modular fantasy character concepts, and short-form animation and video experiments.
 - **Independent research:** [Reconstruction of Complex Systems by Path Annihilation Under Maximum Noise Regime](https://philpapers.org/rec/VIDROC-2) and [We Are Information](https://philpapers.org/archive/VIDWAI.pdf).
 
